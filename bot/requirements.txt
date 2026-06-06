@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+telethon
+python-dotenv
+parse-torrent-title
+pyjwt
+cryptg
+motor
+aiofiles
+dnspython
+httpx
